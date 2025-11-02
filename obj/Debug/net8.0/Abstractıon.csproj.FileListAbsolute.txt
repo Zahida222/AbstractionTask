@@ -1,0 +1,14 @@
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\bin\Debug\net8.0\Abstractıon.exe
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\bin\Debug\net8.0\Abstractıon.deps.json
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\bin\Debug\net8.0\Abstractıon.runtimeconfig.json
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\bin\Debug\net8.0\Abstractıon.dll
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\bin\Debug\net8.0\Abstractıon.pdb
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\obj\Debug\net8.0\Abstractıon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\obj\Debug\net8.0\Abstractıon.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\obj\Debug\net8.0\Abstractıon.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\obj\Debug\net8.0\Abstractıon.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\obj\Debug\net8.0\Abstractıon.dll
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\obj\Debug\net8.0\refint\Abstractıon.dll
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\obj\Debug\net8.0\Abstractıon.pdb
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\obj\Debug\net8.0\Abstractıon.genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive\Desktop\Record\Abstractıon\obj\Debug\net8.0\ref\Abstractıon.dll

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Abstractıon")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fdeb41734bca209e934936f9abcd66a4f36654db")]
 [assembly: System.Reflection.AssemblyProductAttribute("Abstractıon")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Abstractıon")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
